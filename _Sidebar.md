@@ -1,1 +1,1 @@
-Hello It's me
+[Need Help? Press here](https://discord.gg/zKXf2BGzSf)
