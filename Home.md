@@ -15,12 +15,6 @@ Building Block: TBC
 
 Room Number: TBC
 
-## Workshop Program
-
-## Learning Objectives
-
-## Team
-
 ## References
 ### Human-Robot Teams
 Haddadin, Sami, Michael Suppa, Stefan Fuchs, Tim Bodenmüller, Alin Albu-Schäffer, and Gerd Hirzinger. 2011. “Towards the Robotic Co-Worker,” 261–82. https://doi.org/10.1007/978-3-642-19457-3_16.
